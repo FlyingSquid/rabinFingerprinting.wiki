@@ -1,3 +1,6 @@
+## Block Sizes
+Pairs of altered files were tested with different max block sizes.
+
 | File Pair | Number of resent blocks | Max Block size | Max expected size | Resent size (without header) |   | Change in file size (bytes) |   | Headers Sent Second time | Total Sent second time | File Size | % of file sent |
 |-----------|-------------------------|----------------|-------------------|------------------------------|---|-----------------------------|---|--------------------------|------------------------|-----------|----------------|
 | Haskell   | 1                       | 512            | 256               | 120                          |   | 1                           |   | 17                       | 273                    | 3357      | 8.132260947    |
